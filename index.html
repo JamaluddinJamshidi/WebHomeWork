@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قلمستان | فروشگاه قرطاسیه</title>
+<script>
+try {
+  const theme = localStorage.getItem("qalamrang-theme");
+  if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+} catch {}
+try {
+  if (localStorage.getItem("qalamestan-language") === "en") {
+    document.documentElement.lang = "en";
+    document.documentElement.dir = "ltr";
+  }
+} catch {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span id="brand-main">قلمستان</span>
+      <bdi id="brand-secondary" class="brand-en" lang="en" dir="ltr">Qalamestan</bdi>
+    </a>
+    <nav class="header-nav" data-label="navigation" aria-label="پیوندهای سایت">
+      <a href="#top" data-copy="home">خانه</a>
+      <a href="#products" data-copy="products">محصولات</a>
+    </nav>
+    <div class="header-actions">
+      <div class="preferences">
+        <button id="language-toggle" type="button" lang="en">English</button>
+        <button id="theme-toggle" type="button" aria-label="حالت تاریک" aria-pressed="false"><span aria-hidden="true"></span></button>
+      </div>
+      <button id="open-cart" type="button">
+        <span data-copy="cart">سبد خرید</span><span id="count">۰</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="intro">
+    <p class="eyebrow" data-copy="shop">فروشگاه قرطاسیه</p>
+    <h1 class="hero-title">
+      <span data-copy="heroLine1">برای نوشتن،</span>
+      <span class="hero-title-accent" data-copy="heroLine2">خواندن و نقاشی</span>
+    </h1>
+    <p class="hero-description" data-copy="intro">از قلم و کتابچه برای مکتب تا رنگ و برس برای نقاشی.</p>
+    <a class="primary" href="#products" data-copy="browse">دیدن محصولات</a>
+  </div>
+  <div class="hero-image" role="img" aria-label="کتابچه، مدادهای رنگه و وسایل نقاشی"></div>
+</section>
+<section id="products" class="catalog"><div class="catalog-heading"><div><h2 data-copy="products">محصولات</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="جستجوی محصول" aria-label="جستجوی محصول"></label></div>
+<div class="filters" aria-label="دسته‌بندی محصولات"><button data-category="همه" aria-pressed="true">همه</button><button data-category="قلم" aria-pressed="false">قلم</button><button data-category="کتابچه" aria-pressed="false">کتابچه</button><button data-category="کتاب" aria-pressed="false">کتاب</button><button data-category="نقاشی" aria-pressed="false">وسایل نقاشی</button></div>
+<div id="grid" class="grid" aria-live="polite"></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-identity">
+      <a href="#top" id="footer-brand">قلمستان</a>
+      <p data-copy="shop">فروشگاه قرطاسیه</p>
+    </div>
+    <nav class="footer-nav" data-label="footerNavigation" aria-label="پیوندهای پایین صفحه">
+      <a href="#products" data-copy="products">محصولات</a>
+      <a href="#top" data-copy="backToTop">بازگشت به بالا</a>
+    </nav>
+  </div>
+</footer>
+<dialog id="cart"><div class="cart-head"><h2 data-copy="cart">سبد خرید</h2><button id="close-cart" aria-label="بستن سبد خرید">×</button></div><div id="cart-items"></div><div class="total"><span data-copy="total">مجموع</span> <strong id="total"></strong></div></dialog>
+</body>
+</html>
